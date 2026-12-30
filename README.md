@@ -5,7 +5,7 @@ Juegos de investigación policial para resolver en grupo, en el navegador y sin 
 **Jugar:** https://passasrg.github.io/expedientes-abiertos/
 
 - **Salmuera:** una desaparición, para 2 personas, 60 minutos.
-- **Sudestada:** un asesinato, para 4 a 8 personas, 80 minutos.
+- **Caso nuevo (en creación):** un asesinato, para 4 a 8 personas, 80 minutos.
 
 ## Cómo se entra
 
